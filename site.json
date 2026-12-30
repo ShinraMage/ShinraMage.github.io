@@ -3,11 +3,12 @@
   "email": "shinra@posetmage.com",
   "url": "https://shinra.posetmage.com",
   "icon": "https://posetmage.com/Images/Icon/ShinraMage.svg",
-  "slogan": "撃って良いのは、撃たれる覚悟のある奴だけだ",
+  "slogan": "彼方にこそ栄えあり。届かぬからこそ挑むのだ。 --征服王",
   "navigation": [
     { "title": "About", "url": "/About/" },
-    { "title": "Blog", "url": "/Blog/" },
-    { "title": "Grimoire", "url": "/Grimoire/" },
+    { "title": "ブログ記事", "url": "/Blog/" },
+    { "title": "日誌", "url": "/Journal/" },
+    { "title": "魔導書", "url": "/Grimoire/" },
     { "title": "Contact", "url": "/Contact/" }
   ]
 }
